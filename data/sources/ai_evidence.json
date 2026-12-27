@@ -1,0 +1,432 @@
+{
+  "IR-O-U-0234": {
+    "ugc_id": "83",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.manipal.edu/news-and-events/news/mahe-strengthens-ai-transformation-with-google-india-partnership",
+    "headroom_quote": "MAHE will work towards establishing a Google-powered AI Centre of Excellence",
+    "ai_intent": 1,
+    "intent_url": "https://www.manipal.edu/news-and-events/news/mahe-strengthens-ai-transformation-with-google-india-partnership",
+    "intent_quote": "signed a Memorandum of Understanding (MoU) on 26 September 2026.",
+    "search_notes": "Checked manipal.edu: MAGIC AI-agentic initiative and Google India MoU (26 Sep 2026) for Google-powered AI CoE."
+  },
+  "IR-O-U-0391": {
+    "ugc_id": "122",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.thehindu.com/news/national/andhra-pradesh/bits-amaravati-to-be-the-first-dedicated-ai-campus-in-country/article70739017.ece",
+    "headroom_quote": "BITS Amaravati to be the first dedicated AI campus in country",
+    "ai_intent": 1,
+    "intent_url": "https://www.thehindu.com/news/national/andhra-pradesh/bits-amaravati-to-be-the-first-dedicated-ai-campus-in-country/article70739017.ece",
+    "intent_quote": "BITS Pilani AI Plus Campus coming up in Amaravati",
+    "search_notes": "Checked bits-pilani.ac.in (APPCAIR) and thehindu.com (13 Mar 2026): dedicated AI Plus Campus at Amaravati."
+  },
+  "IR-O-U-0436": {
+    "ugc_id": "130",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.amrita.edu/school/artificial-intelligence/coimbatore/",
+    "headroom_quote": "The School of Artificial Intelligence at Amrita Vishwa Vidyapeetham",
+    "ai_intent": 1,
+    "intent_url": "https://www.prnewswire.com/in/news-releases/orion-innovation-and-amrita-vishwa-vidyapeetham-renew-partnership-to-advance-ai-education-302968692.html",
+    "intent_quote": "launched a joint Applied Generative AI elective for Amrita engineering students",
+    "search_notes": "Checked amrita.edu/school/artificial-intelligence and prnewswire.com (16 Dec 2026 Orion AI renewal and Jun 2026 GenAI elective)."
+  },
+  "IR-O-U-0473": {
+    "ugc_id": "147",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.srmist.edu.in/lab/accelerated-ai-computing-lab/",
+    "headroom_quote": "SRMIST and NVIDIA have collaborated to enable the Centre of Excellence",
+    "ai_intent": 1,
+    "intent_url": "https://techvantage.ai/newsroom/techvantage-ai-and-srm-institute-sign-mou",
+    "intent_quote": "Techvantage AI and SRM Institute of Science and Technology Sign MoU",
+    "search_notes": "Checked srmist.edu.in (NVIDIA CoE-AIDLHDS) and techvantage.ai (31 Dec 2025 Agentic AI MoU)."
+  },
+  "IR-O-I-1441": {
+    "ugc_id": "149",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0.5,
+    "intent_url": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-2026-to-explore-healthcare-at-the-intersection-of-ai-and-medicine/article71560955.ece",
+    "intent_quote": "The Future of Medicine: Harnessing AI for Better Healthcare",
+    "search_notes": "Checked saveetha.com, simatsengineering.com/centre-of-excellence (only ASDC E-Vehicle/5G/robotics labs, no AI CoE/campus found; saveetha.ac.in is separate affiliated Saveetha Engineering College). The Hindu Sustainability Dialogues Oct 2026 hosted with SIMATS."
+  },
+  "IR-O-U-0490": {
+    "ugc_id": "155",
+    "ai_headroom": 0,
+    "headroom_url": "https://vit.ac.in/centers/cfair",
+    "headroom_quote": "Centre For Artificial Intelligence Research (C-FAIR) is established as VIT commitment",
+    "ai_intent": 0.5,
+    "intent_url": "https://vit.ac.in/event/indiaai-impact-summit-2026-pre-summit-event",
+    "intent_quote": "IndiaAI Impact Summit 2026 - Pre-Summit event at VIT",
+    "search_notes": "Checked vit.ac.in/centers/cfair, crf.vit.ac.in/ai-nvidia-roboex/, and Feb 2026 IndiaAI Pre-Summit event."
+  },
+  "IR-O-U-0363": {
+    "ugc_id": "117",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.prameyatimes.com/odisha-targets-ai-capital-status-soa-plans-dedicated-centre",
+    "headroom_quote": "planned to set up a dedicated AI centre",
+    "ai_intent": 0.5,
+    "intent_url": "https://www.soa.ac.in/general-notifications/2025/12/12/aic-soa-foundation-conducts-central-zone-odisha-ai-symposium-2025",
+    "intent_quote": "AIC-SOA Foundation Conducts Central Zone Odisha AI Symposium-2025",
+    "search_notes": "Checked soa.ac.in (Dec 2025 Odisha AI Symposium/Hackathon) and prameyatimes.com (VC announced plans for dedicated AI centre)."
+  },
+  "IR-O-U-0356": {
+    "ugc_id": "116",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.industrialautomationindia.in/news/protiviti-kiit-ai-center-of-excellence-launch",
+    "headroom_quote": "establish an AI Center of Excellence (CoE) at the university campus",
+    "ai_intent": 1,
+    "intent_url": "https://www.industrialautomationindia.in/news/protiviti-kiit-ai-center-of-excellence-launch",
+    "intent_quote": "Protiviti Member Firm for India has entered a strategic partnership with KIIT",
+    "search_notes": "Checked industrialautomationindia.in (11 Aug 2026): Protiviti and KIIT AI Center of Excellence launch."
+  },
+  "IR-O-U-0747": {
+    "ugc_id": "669",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.cuchd.in/research/ai.php",
+    "headroom_quote": "Centre of Excellence in Artificial Intelligence DGX A100",
+    "ai_intent": 1,
+    "intent_url": "https://news.cuchd.in/2025/08/indias-first-ai-augmented.html",
+    "intent_quote": "first AI Augmented Multidisciplinary Chandigarh University Uttar Pradesh",
+    "search_notes": "Checked cuchd.in/research/ai.php (DGX A100 CoE) and news.cuchd.in/2025/08 (Aug 2025 AI Augmented campus launch)."
+  },
+  "IR-O-U-0222": {
+    "ugc_id": "80",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.thehindu.com/news/national/karnataka/jss-aher-mysuru-partners-with-google-research-in-ai-healthcare-studies/article69772598.ece",
+    "headroom_quote": "pioneering artificial intelligence (AI) research led by Google Research",
+    "ai_intent": 1,
+    "intent_url": "https://www.thehindu.com/news/national/karnataka/ai-impact-summit-jss-aher-joins-consortium-of-healthcare-varsities/article70656248.ece",
+    "intent_quote": "Consortium of Innovative Healthcare Universities during the India AI Impact Summit 2026",
+    "search_notes": "Checked thehindu.com: Jul 2025 Google Research AMIE healthcare study (no permanent campus CoE lab) and Feb 2026 AI Impact Summit Consortium MoU."
+  },
+  "IR-O-U-0497": {
+    "ugc_id": "468",
+    "ai_headroom": 0,
+    "headroom_url": "https://amity.edu/noida/acai/computing-facilities.aspx",
+    "headroom_quote": "The Amity Centre for Artificial Intelligence has an advanced supercomputing facility",
+    "ai_intent": 1,
+    "intent_url": "https://amity.edu/space-mission/MOU.aspx",
+    "intent_quote": "on 5th March 2025 to spearhead advancements in Remote Sensing, GIS, AI",
+    "search_notes": "Checked amity.edu/noida/acai/computing-facilities.aspx (NVIDIA DGX2 A100 / GB10) and amity.edu/space-mission/MOU.aspx (Mar 2025 NRSC-ISRO AI MoU)."
+  },
+  "IR-O-U-0329": {
+    "ugc_id": "112",
+    "ai_headroom": 0,
+    "headroom_url": "https://saii.edu.in/about-us.php",
+    "headroom_quote": "launching the Symbiosis Artificial Intelligence Institute",
+    "ai_intent": 1,
+    "intent_url": "https://www.fintechbiznews.com/fintech-technology/fadnavis-inaugurates-symbiosis-ai-institute",
+    "intent_quote": "inauguration of Symbiosis Artificial Intelligence Institute (SAII-SAI) at Symbiosis International University",
+    "search_notes": "Checked saii.edu.in and fintechbiznews.com (20 Aug 2025 inauguration of dedicated Symbiosis AI Institute SAII)."
+  },
+  "IR-O-U-0020": {
+    "ugc_id": "45",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.kluniversity.in/Partners-microsoft.aspx",
+    "headroom_quote": "Microsoft will set up the core AI infrastructure and an IOT Hub",
+    "ai_intent": 1,
+    "intent_url": "https://www.business-standard.com/content/press-releases-ani/kl-deemed-to-be-university-launches-nation-s-first-agentic-ai-campus-with-hcl-guvi-ai-labs-126092200019_1.html",
+    "intent_quote": "KL Deemed to be University Launches Nation's First Agentic AI Campus",
+    "search_notes": "Checked kluniversity.in/Partners-microsoft.aspx (Intelligent Cloud Hub) and business-standard.com (22 Sep 2026 HCL GUVI Agentic AI Campus MoU)."
+  },
+  "IR-O-I-1480": {
+    "ugc_id": "119",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.thapar.edu/aboutus/newspage/tiet-partners-with-nvidia-to-launch-thapar-school-of-advanced-ai-and-d",
+    "headroom_quote": "TIET partners with NVIDIA to launch Thapar School of Advanced AI",
+    "ai_intent": 0.5,
+    "intent_url": "https://innovation.thapar.edu/",
+    "intent_quote": "Innovation Challenge 2026 SabkaAI: AI for Inclusion",
+    "search_notes": "Checked thapar.edu (NVIDIA Advanced AI School) and innovation.thapar.edu (2026 SabkaAI pre-summit hackathon)."
+  },
+  "IR-O-U-0458": {
+    "ugc_id": "138",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0.5,
+    "intent_url": "https://www.kalasalingam.ac.in/iccrtee-2026/",
+    "intent_quote": "explore the application of artificial intelligence, machine learning, and deep learning",
+    "search_notes": "Checked kalasalingam.ac.in AI/ML and DS course pages (only TIFAC-CORE Network Engg and B.Tech CSE-AI programmes verified, no AI CoE/campus found). ICCRTEE-2026 conference May 2026."
+  },
+  "IR-O-U-0476": {
+    "ugc_id": "150",
+    "ai_headroom": 0,
+    "headroom_url": "https://apps.sastra.edu/AIML/about.php",
+    "headroom_quote": "Shared high-performance GPU clusters, including NVIDIA DGX Spark units",
+    "ai_intent": 1,
+    "intent_url": "https://m.thewire.in/article/ptiprnews/hyderabad-edtech-edwisely-powers-sastra-ai-betting-indias-universities-are-ready-to-move-past-the-lms",
+    "intent_quote": "gone live with SASTRA.AI, an AI-driven learning initiative built for SASTRA Deemed University",
+    "search_notes": "Checked apps.sastra.edu/AIML/about.php (TCS Foundation TIC + NVIDIA DGX Spark), thewire.in (17 Aug 2026 SASTRA.AI), and thehindu.com (Mar 2026 AI MoUs)."
+  },
+  "IR-O-U-0379": {
+    "ugc_id": "448",
+    "ai_headroom": 0,
+    "headroom_url": "https://happenings.lpu.in/lpu-announces-to-establish-nvidia-ai-data-center/",
+    "headroom_quote": "proudly announces the establishment of NVIDIA AI Data Center",
+    "ai_intent": 0.5,
+    "intent_url": "https://happenings.lpu.in/lpu-unveiled-15-breakthrough-ai-innovations-at-india-ai-impact-summit-2026/",
+    "intent_quote": "LPU presented 15 AI driven projects developed by its students",
+    "search_notes": "Checked happenings.lpu.in (NVIDIA DGX A100 Data Center and Feb 2026 India AI Impact Summit project showcase)."
+  },
+  "IR-O-I-1110": {
+    "ugc_id": "100",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0,
+    "intent_url": "",
+    "intent_quote": "",
+    "search_notes": "Checked dpu.edu.in, dypsst.dpu.edu.in/artificial-intelligence-and-data-science/, and events.dpu.edu.in; only B.Tech/M.Tech AI programmes found, no AI campus, CoE partner, or 2025-2026 AI announcement found (dypiu.ac.in and dypvp.edu.in are distinct)."
+  },
+  "IR-O-U-0564": {
+    "ugc_id": "479",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.ciol.com/news/upes-inaugurates-coe-for-ai-to-drive-innovation-and-research-excellence-8976282",
+    "headroom_quote": "UPES launches Centre of Excellence for AI to drive innovation",
+    "ai_intent": 1,
+    "intent_url": "https://telanganatoday.com/upes-partners-with-openai-to-transform-into-ai-first-university",
+    "intent_quote": "partnering with OpenAI to deploy ChatGPT Edu across campus",
+    "search_notes": "Checked ciol.com (Apr 2025 NVIDIA DGX H100 AI CoE) and telanganatoday.com (Apr 2026 OpenAI ChatGPT Edu AI-First partnership)."
+  },
+  "IR-O-U-0555": {
+    "ugc_id": "171",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167125&reg=48&lang=2",
+    "headroom_quote": "Uttarakhand Gets First NVIDIA DGX B200-Powered AI-HPC Facility at Graphic Era",
+    "ai_intent": 1,
+    "intent_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167125&reg=48&lang=2",
+    "intent_quote": "Posted On: 16 SEP 2025 2:19PM by PIB Delhi",
+    "search_notes": "Checked pib.gov.in PRID=2167125 (16 Sep 2025 inauguration of Centre of Excellence for AI with NVIDIA DGX B200)."
+  },
+  "IR-O-U-0295": {
+    "ugc_id": "98",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0.5,
+    "intent_url": "https://m.thewire.in/article/ptiprnews/adani-healthcare-medikabazaar-and-united-imaging-to-host-unexgen-in-wardha",
+    "intent_quote": "artificial intelligence-enabled workflows, and their real-world clinical applications",
+    "search_notes": "Checked adani.com (Jun 2025 Global CoE in Healthcare, non-AI; dmiher.edu.in timed out). m.thewire.in (17 Apr 2026 uNexGen AI imaging event at DMIHER Wardha) and aiher.edu.in IDICAIHEI-2026 PDF verified."
+  },
+  "IR-O-N-10": {
+    "ugc_id": "109",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.prnewswire.com/in/news-releases/nmims-signs-mou-with-livnsense-technologies-to-set-up-a-joint-ai-center-of-excellence-amp-research-876874799.html",
+    "headroom_quote": "jointly create the AI Center of Excellence & Research",
+    "ai_intent": 1,
+    "intent_url": "https://www.thehindu.com/education/nmims-launches-initiative-to-embed-ai-skills-in-student-curriculum/article71164662.ece",
+    "intent_quote": "NMIMS launches initiative to embed AI skills in student curriculum",
+    "search_notes": "Checked prnewswire.com (LivNSense AI CoE), spandan.nmims.edu (May 2026 Indore Vibe6 CoE), and thehindu.com (1 Jul 2026 NMIMS Horizon AI)."
+  },
+  "IR-O-U-0474": {
+    "ugc_id": "148",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.sathyabama.ac.in/academics/schools/school-computing",
+    "headroom_quote": "school also has Centre of Excellence with CapGemini",
+    "ai_intent": 0.5,
+    "intent_url": "https://indiabookofrecords.in/maximum-students-simultaneously-building-generative-ai-applications/",
+    "intent_quote": "Maximum Students Simultaneously Building Generative AI Applications",
+    "search_notes": "Checked sathyabama.ac.in/academics/schools/school-computing (general CapGemini CoE and AI specializations) and indiabookofrecords.in (Oct 2026 1212 students GenAI record)."
+  },
+  "IR-O-U-0642": {
+    "ugc_id": "ioe",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://snu.edu.in/news/university-deploys-magus-high-performance-computing-cluster/",
+    "headroom_quote": "used in many research areas, including engineering, physics, chemistry, AI, and ML",
+    "ai_intent": 0.5,
+    "intent_url": "https://snu.edu.in/news/ai-takes-centre-stage-at-faculty-professional-development-programme/",
+    "intent_quote": "hands-on workshop on embedding AI into teaching",
+    "search_notes": "Checked snu.edu.in: Magus HPC cluster supports AI/ML among general sciences (no external AI CoE partner found), Jul 2026 faculty AI FDP."
+  },
+  "IR-O-U-0749": {
+    "ugc_id": "623",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://m.thewire.in/article/ptiprnews/manipal-university-jaipur-and-rajasthan-agriculture-department-sign-mou-to-promote-ai-driven-agricultural-innovation",
+    "headroom_quote": "establish a Centre of Excellence for agricultural research and innovation",
+    "ai_intent": 1,
+    "intent_url": "https://m.thewire.in/article/ptiprnews/manipal-university-jaipur-and-rajasthan-agriculture-department-sign-mou-to-promote-ai-driven-agricultural-innovation",
+    "intent_quote": "application of Artificial Intelligence (AI) and smart technologies",
+    "search_notes": "Checked jaipur.manipal.edu and m.thewire.in (11 Jul 2026 Rajasthan Agriculture Dept MoU for AI-enabled agritech and planned CoE)."
+  },
+  "IR-O-I-1361": {
+    "ugc_id": "95",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.bvuniversity.edu.in/ug-programmes/btech-artificial-intelligence-and-machine-learning",
+    "headroom_quote": "partnered with IBM to offer an Integrated B.Tech in Artificial Intelligence",
+    "ai_intent": 0.5,
+    "intent_url": "https://www.bvuniversity.edu.in/coepune/events-details/one-week-the-faculty-development-programme-fdp-on-ai-driven-pedagogy-research-aligning-with-emerging-industry-needs/2918",
+    "intent_quote": "enhancing faculty competence in Artificial Intelligence applications for teaching and research",
+    "search_notes": "Checked bvuniversity.edu.in (IBM-integrated B.Tech AI&ML curriculum and Jan 2026 AI pedagogy FDP) and sdg-hackathon.in."
+  },
+  "IR-O-I-1486": {
+    "ugc_id": "152",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.agilisium.com/newsroom/agilisium-and-sri-ramachandra-institute-of-higher-education-and-research-sriher-forge-strategic-partnership-to-launch-indias-first-agentic-ai-powered-digital-health-research-centre",
+    "headroom_quote": "Agilisium and Sri Ramachandra Institute of Higher Education and Research",
+    "ai_intent": 1,
+    "intent_url": "https://www.agilisium.com/newsroom/agilisium-and-sri-ramachandra-institute-of-higher-education-and-research-sriher-forge-strategic-partnership-to-launch-indias-first-agentic-ai-powered-digital-health-research-centre",
+    "intent_quote": "signed a Memorandum of Understanding (MoU) with the prestigious Sri Ramachandra Institute",
+    "search_notes": "Checked agilisium.com (21 Jul 2025 MoU establishing India's first Agentic AI-Powered Digital Health & Research Centre with SRIHER)."
+  },
+  "IR-O-U-0451": {
+    "ugc_id": "135",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0,
+    "intent_url": "",
+    "intent_quote": "",
+    "search_notes": "Checked care.edu.in, care.edu.in/college-news-events/, and admission.care.edu.in/karur; no AI campus, CoE partner, or 2025-2026 public AI announcement verified."
+  },
+  "IR-O-U-0223": {
+    "ugc_id": "79",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://set.jainuniversity.ac.in/academics/computer-science-engineering/btech-computer-science-engineering-gen-ai-in-association-with-ibm",
+    "headroom_quote": "offered in association with IBM and includes a specialised track in Generative AI",
+    "ai_intent": 0.5,
+    "intent_url": "https://set.jainuniversity.ac.in/news/edge-ai-and-iot-aligned-training-programme",
+    "intent_quote": "conducted a five-day Industry-Aligned Skill Development Programme (SDP) on",
+    "search_notes": "Checked set.jainuniversity.ac.in (IBM-associated GenAI degree track, Mar 2026 IoT & Edge AI SDP) and soc.jainuniversity.ac.in."
+  },
+  "IR-O-U-0217": {
+    "ugc_id": "76",
+    "ai_headroom": 0,
+    "headroom_url": "https://in.newsroom.ibm.com/CHRIST-University-and-IBM-Launch-Innovation-Center-for-Artificial-Intelligence",
+    "headroom_quote": "establishment of the IBM Innovation Center for Artificial Intelligence",
+    "ai_intent": 1,
+    "intent_url": "https://in.newsroom.ibm.com/CHRIST-University-and-IBM-Launch-Innovation-Center-for-Artificial-Intelligence",
+    "intent_quote": "August 11, 2026: CHRIST (Deemed to be University) and IBM",
+    "search_notes": "Checked in.newsroom.ibm.com (11 Aug 2026 IBM Innovation Center for AI) and henotictech.com (Aug 2025 Google AI CoE)."
+  },
+  "IR-O-U-0389": {
+    "ugc_id": "121",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.atlantis-press.com/proceedings/waciis-26/preface",
+    "headroom_quote": "organized by the Centre for Artificial Intelligence, Banasthali Vidyapith, India",
+    "ai_intent": 0.5,
+    "intent_url": "https://www.atlantis-press.com/proceedings/waciis-26/preface",
+    "intent_quote": "Workshop on Applications of Computational Intelligence and Interactive Systems (WACIIS 2026)",
+    "search_notes": "Checked atlantis-press.com (WACIIS 2026 organized by internal Centre for AI; banasthali.org refused connections)."
+  },
+  "IR-O-U-0370": {
+    "ugc_id": "120",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.thehindu.com/news/cities/puducherry/sbv-introducesai-for-patient-care-research/article36049383.ece",
+    "headroom_quote": "The Centre for Healthcare Artificial Intelligence and Research (CHAIR)",
+    "ai_intent": 0.5,
+    "intent_url": "https://images.sbvu.ac.in/wp-content/uploads/2025/09/2.-AIU-SBVDU-AADC-2025-26-calendar-1.pdf",
+    "intent_quote": "Harnessing AI for academic excellence and research innovation",
+    "search_notes": "Checked thehindu.com (internal CHAIR division, no external CoE partner) and images.sbvu.ac.in (2025-26 AIU-SBVDU AI workshops PDF)."
+  },
+  "IR-O-U-0190": {
+    "ugc_id": "434",
+    "ai_headroom": 0,
+    "headroom_url": "https://shooliniuniversity.com/yogananda-school-of-ai-computer-and-data-sciences",
+    "headroom_quote": "Valuable collaboration with global giants like IBM, AWS, Microsoft, and IKIGai Academy",
+    "ai_intent": 1,
+    "intent_url": "https://shooliniuniversity.com/news/shoolini-university-antier-solutions-sign-ai-and-blockchain-mou",
+    "intent_quote": "collaborate on Artificial Intelligence, Large Language Models (LLMs), Blockchain",
+    "search_notes": "Checked shooliniuniversity.com (Yogananda School of AI, XR & AI Research Centre, IBM/AWS/Microsoft ties, May 2026 5-yr Antier AI MoU)."
+  },
+  "IR-O-U-0043": {
+    "ugc_id": "49",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.thehindu.com/news/national/andhra-pradesh/google-ai-lab-inaugurated-at-vignans-university-in-ap/article71056979.ece",
+    "headroom_quote": "Google AI Lab was inaugurated at Vignan University on Wednesday",
+    "ai_intent": 1,
+    "intent_url": "https://www.thehindu.com/news/national/andhra-pradesh/google-ai-lab-inaugurated-at-vignans-university-in-ap/article71056979.ece",
+    "intent_quote": "first university in Andhra Pradesh to establish such a facility",
+    "search_notes": "Checked thehindu.com: 4 Jun 2026 Google AI Lab with Google Cloud & Gemini Enterprise, and Apr 2026 Intel India AI MoU."
+  },
+  "IR-O-U-0446": {
+    "ugc_id": "133",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://www.bharathuniv.ac.in/school-of-computing.php",
+    "headroom_quote": "Centre of Excellence in digital forensics and Artificial Intelligence",
+    "ai_intent": 0,
+    "intent_url": "",
+    "intent_quote": "",
+    "search_notes": "Checked bharathuniv.ac.in/school-of-computing.php (shared internal forensics & AI CoE without named Big-Tech partner) and news search for 2025-2026 AI events: none found."
+  },
+  "IR-O-U-0373": {
+    "ugc_id": "542",
+    "ai_headroom": 0,
+    "headroom_url": "https://www.chitkara.edu.in/coe/chaise-ai-education-studio/",
+    "headroom_quote": "ChAISE (Chitkara University AI Education Studio) is a university-wide platform advancing Artificial Intelligence",
+    "ai_intent": 0.5,
+    "intent_url": "https://www.chitkara.edu.in/news/chitkara-university-receives-national-ai-award-for-mindglyph/",
+    "intent_quote": "Global Artificial Intelligence (AI) Summit & CII National AI Awards 2026",
+    "search_notes": "Checked chitkara.edu.in/coe/chaise-ai-education-studio/, /cse-ai-with-microsoft/, and Oct 2026 CII National AI Award news."
+  },
+  "IR-O-U-0239": {
+    "ugc_id": "85",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://nitte.edu.in/nmamit/department-AI&ML.php",
+    "headroom_quote": "a centrally managed Centre of Excellence in AI&ML to support student projects",
+    "ai_intent": 0.5,
+    "intent_url": "https://daijiworld.com/news/newsDisplay?newsID=1295102",
+    "intent_quote": "won first place at the national-level Nitte Hackathon for developing",
+    "search_notes": "Checked nitte.edu.in (department AI&ML CoE + Intel/Dell AI Skills Lab & Jun-Jul 2025 FDPs) and daijiworld.com (Oct 2025 Nitte AI Hackathon)."
+  },
+  "IR-O-U-0168": {
+    "ugc_id": "68",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0.5,
+    "intent_url": "https://conference.mmumullana.org/icmmdu-2026/",
+    "intent_quote": "ICMMDU-2026 | International Conference on Machine Intelligence, Modeling, Digitalization and Ubiquity",
+    "search_notes": "Checked mmumullana.org/centre-of-excellence/ and courses (no AI campus or AI CoE partner found; SAP/Cisco/NI CoEs are non-AI). Verified ICMMDU-2026 conference on conference.mmumullana.org."
+  },
+  "IR-O-U-0541": {
+    "ugc_id": "474",
+    "ai_headroom": 0,
+    "headroom_url": "https://shardaevents.com/events/caimif-organizing-a-hands-on-training-program-on-ai-machine-learning-computer-vision-deep-learning-and-nvidia-dgx100-supercomputer?id=1229",
+    "headroom_quote": "Centre for Artificial Intelligence in Medicine, Imaging & Forensics (CAIMIF)",
+    "ai_intent": 1,
+    "intent_url": "https://www.sharda.ac.in/connect/news-details/sharda-university-8rney-ai-legal-education-partnership/",
+    "intent_quote": "signed a Memorandum of Understanding with 8rney to introduce advanced Legal AI tools",
+    "search_notes": "Checked shardaevents.com (CAIMIF with NVIDIA DGX100 training Feb-May 2025) and sharda.ac.in (29 Jul 2026 8rney Legal AI MoU)."
+  },
+  "IR-O-U-0011": {
+    "ugc_id": "43",
+    "ai_headroom": 0,
+    "headroom_url": "https://citytoday.media/2025/04/17/gitam-university-bengaluru-inaugurates-robotics-ai-centre-of-excellence-in-collaboration-with-sirena-technologies/",
+    "headroom_quote": "inauguration of its Robotics & Artificial Intelligence Centre of Excellence",
+    "ai_intent": 1,
+    "intent_url": "https://citytoday.media/2025/04/17/gitam-university-bengaluru-inaugurates-robotics-ai-centre-of-excellence-in-collaboration-with-sirena-technologies/",
+    "intent_quote": "GITAM University, Bengaluru, Inaugurates Robotics & AI Centre of Excellence",
+    "search_notes": "Checked citytoday.media (17 Apr 2025 Sirena Technologies Robotics & AI CoE launch) and thehindu.com (Dec 2026 National AI Challenge)."
+  },
+  "IR-O-U-0321": {
+    "ugc_id": "110",
+    "ai_headroom": 1,
+    "headroom_url": "",
+    "headroom_quote": "",
+    "ai_intent": 0,
+    "intent_url": "",
+    "intent_quote": "",
+    "search_notes": "Checked dypatil.edu: the campus Centre of Excellence is an architectural building (LEED Platinum/RIBA), and RAIT lists only AI courses; no AI CoE or readable 2025-2026 AI announcement found."
+  },
+  "IR-O-U-0202": {
+    "ugc_id": "73",
+    "ai_headroom": 0,
+    "headroom_url": "https://education.economictimes.indiatimes.com/news/higher-education/bit-mesra-sets-up-nvidia-powered-centre-of-excellence-for-ai-advanced-computing/132414389",
+    "headroom_quote": "announced the establishment of an NVIDIA-powered Centre of Excellence",
+    "ai_intent": 1,
+    "intent_url": "https://education.economictimes.indiatimes.com/news/higher-education/bit-mesra-sets-up-nvidia-powered-centre-of-excellence-for-ai-advanced-computing/132414389",
+    "intent_quote": "BIT Mesra sets up NVIDIA-powered Centre of Excellence for AI, advanced computing",
+    "search_notes": "Checked education.economictimes.indiatimes.com (15 Jul 2026 NVIDIA B200 CoE launch on 72nd Foundation Day)."
+  },
+  "IR-O-U-0169": {
+    "ugc_id": "72",
+    "ai_headroom": 0.5,
+    "headroom_url": "https://manavrachna.edu.in/mriirs/school-of-engineering-technology/department-of-computer-science-engineering/research-and-innovation/centre-of-excellence",
+    "headroom_quote": "Centre for Artificial Intelligence & Machine Learning and Cloud Computing",
+    "ai_intent": 0.5,
+    "intent_url": "https://manavrachna.edu.in/slm/prism/conference",
+    "intent_quote": "PRISM Conference will dwell on the evolving dimensions of AI",
+    "search_notes": "Checked manavrachna.edu.in/mriirs (dept AI&ML/Cloud CoE, Intel Systems Lab, Microsoft CSE track) and slm/prism/conference (Nov 2026 PRISM In the Era of AI conference)."
+  }
+}
