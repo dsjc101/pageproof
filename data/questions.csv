@@ -1,0 +1,26 @@
+id,type,question,gold_answer,gold_page,keywords
+1,easy,Who is listed as the Chairman of AICTE in the Message section?,Prof. Anil D. Sahasrabudhe,5,Anil;Sahasrabudhe
+2,easy,Who was the Vice-Chairman of AICTE acknowledged in the Preface?,Prof. M.P. Poonia,7,Poonia
+3,easy,Which institute is Prof. Rajat Moona the Director of in the Committee for Model Curriculum?,IIT Bhilai,9,IIT;Bhilai
+4,easy,What is the course code for the Indian Constitution audit course?,AU301,20,AU301
+5,easy,Who is the instructor of the alternative NPTEL course for Introduction to Electromagnetic Theory?,Prof. Manoj Harbola,33,Manoj;Harbola
+6,easy,Who is the instructor of the alternative NPTEL course for English?,Prof. Aysha Iqbal,62,Aysha;Iqbal
+7,easy,What is the minimum overall pass percentage required in Universal Human Values-II?,40%,72,40
+8,easy,What is the NPTEL ID of the alternative NPTEL course for Environmental Science?,127105018,91,127105018
+9,easy,Which two operating systems are listed as case studies in the PC304 Operating Systems syllabus?,UNIX and NT,115,UNIX;NT
+10,easy,What feature extraction technique is named in the Speech Processing syllabus?,MFCC,132,MFCC
+11,hard,"In the marks-to-grade mapping table, what assigned grade corresponds to the 61-70 mark range?",BC/B,21,BC;B
+12,hard,"In the SIP Module 1 session table, which session numbers cover Health issues and healthy lifestyle?",Sessions 6 and 7,150,6;7
+13,hard,"In the Semester Wise Structure table, what are the total weekly hours and total credits for Semester III?",31 weekly hours and 27.5 credits,25,31;27.5
+14,hard,"In the Semester Wise Structure table, what are the total weekly hours and total credits for Semester VI?",21 weekly hours and 17 credits,27,21;17
+15,hard,Compare the total Program Core credits stated in the Program Core Courses header with the Total Credits row at the end of that table.,The header lists 55 credits whereas the Total Credits row lists 54 credits.,17;18,55;54
+16,hard,How do the credits listed for EEC402 Project-II differ between the EEC summary table and the Semester VIII detailed syllabus?,The EEC summary table lists 7 credits while the Semester VIII detailed syllabus lists 7.5 credits.,19;125,7;7.5
+17,hard,How does the internal versus end-semester assessment split for Theory courses in the Evaluation Scheme compare with the assessment marks split for HS202 Engineering Economics?,"The Evaluation Scheme uses 40% internal and 60% end-semester weightage, whereas Engineering Economics uses 25 Continuous Assessment and 75 End Semester Assessment marks.",21;98,40;60;25;75
+18,hard,What two-letter mark is given when a learner fails for not attending enough lectures and has to take the subject again?,FR,21,FR
+19,hard,"In PC209 Lab on Software Tools and Techniques, what typesetting system must students use to prepare their resume?",LaTeX,85,LaTeX
+20,hard,"During the orientation period, how many incoming undergraduates are paired with one older peer helper and how many with one professor advisor?",About 5 students per senior student buddy and about 20 students per faculty mentor.,152,5;20
+21,unanswerable,What is the annual tuition fee for the B.Tech AI&DS programme?,NOT IN DOCUMENT,,
+22,unanswerable,What is the formula for converting letter grades into SGPA and CGPA?,NOT IN DOCUMENT,,
+23,unanswerable,What merit scholarships or monthly stipends are offered to undergraduate students?,NOT IN DOCUMENT,,
+24,unanswerable,What is the minimum JEE rank required for admission to the B.Tech AI&DS programme?,NOT IN DOCUMENT,,
+25,unanswerable,What are the daily opening and closing timings of the campus library?,NOT IN DOCUMENT,,
