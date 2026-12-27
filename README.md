@@ -11,6 +11,8 @@ Offline question-answering assistant over a single public PDF using local retrie
 
 Requires [Ollama](https://ollama.com/download) (`https://ollama.com/download`) and Python `3.10` to `3.13` (tested on Windows with Python `3.10`).
 
+pypdf is pinned to 7.0.0 because the committed chunks were built with it; 7.4.2 gives 409 chunks instead of 410.
+
 ### Windows (PowerShell)
 ```powershell
 git clone https://github.com/dsjc101/campus-qa
