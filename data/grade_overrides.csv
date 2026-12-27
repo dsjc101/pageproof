@@ -1,0 +1,7 @@
+run,id,correct,made_up,reason
+bm25,11,0,1,"answered BC/B+, table says BC/B"
+bm25,18,0,0,"refusal, ""does not specify"""
+bm25,23,1,0,"refusal, ""does not mention"""
+hybrid,11,0,1,"answered BC/B+, table says BC/B"
+hybrid,18,0,0,"refusal, ""does not specify"""
+hybrid,23,1,0,"refusal, ""does not mention"""

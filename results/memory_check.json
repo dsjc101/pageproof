@@ -1,0 +1,36 @@
+{
+  "runs": [
+    {
+      "retriever": "bm25",
+      "run": 1,
+      "num_questions": 5,
+      "peak_rss_bytes": 3342761984,
+      "peak_rss_mb": 3187.91,
+      "total_seconds": 62.123
+    },
+    {
+      "retriever": "bm25",
+      "run": 2,
+      "num_questions": 5,
+      "peak_rss_bytes": 3366359040,
+      "peak_rss_mb": 3210.41,
+      "total_seconds": 68.935
+    },
+    {
+      "retriever": "hybrid",
+      "run": 1,
+      "num_questions": 5,
+      "peak_rss_bytes": 3668467712,
+      "peak_rss_mb": 3498.52,
+      "total_seconds": 67.16
+    },
+    {
+      "retriever": "hybrid",
+      "run": 2,
+      "num_questions": 5,
+      "peak_rss_bytes": 3659653120,
+      "peak_rss_mb": 3490.12,
+      "total_seconds": 72.754
+    }
+  ]
+}
