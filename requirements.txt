@@ -1,0 +1,7 @@
+ollama==0.6.5
+rank-bm25==0.2.2
+pypdf==7.4.2
+psutil==7.2.2
+pandas==2.2.3
+numpy==2.2.6
+streamlit==1.65.0
