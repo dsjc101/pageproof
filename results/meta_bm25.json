@@ -1,0 +1,7 @@
+{
+  "retriever": "bm25",
+  "num_questions": 25,
+  "peak_rss_bytes": 3930980352,
+  "peak_rss_mb": 3748.88,
+  "total_seconds": 340.238
+}
