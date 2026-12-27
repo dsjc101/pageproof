@@ -9,10 +9,12 @@ Offline question-answering assistant over a single public PDF using local retrie
 
 ## Setup and Run
 
-Requires Ollama and Python `3.10` to `3.13` (tested on Windows with Python `3.10`).
+Requires [Ollama](https://ollama.com/download) (`https://ollama.com/download`) and Python `3.10` to `3.13` (tested on Windows with Python `3.10`).
 
 ### Windows (PowerShell)
 ```powershell
+git clone https://github.com/dsjc101/campus-qa
+cd campus-qa
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -22,6 +24,8 @@ ollama pull nomic-embed-text
 
 ### Mac / Linux
 ```bash
+git clone https://github.com/dsjc101/campus-qa
+cd campus-qa
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -36,11 +40,11 @@ python retrieve.py "total credits of the programme"
 python answer.py "What is the total number of credits of the programme?"
 streamlit run app.py
 ```
-`evaluate.py` refuses to run if `results/run_<retriever>.csv` or `results/meta_<retriever>.json` already exists, so it will not overwrite the committed results (`grade.py`, `measure_memory.py`, `report.py` regenerate grades/memory/report). Part C scripts also use `requirements-data.txt`.
+`app.py` uses BM25 only. `evaluate.py` refuses to run if `results/run_<retriever>.csv` or `results/meta_<retriever>.json` already exists, so it will not overwrite the committed results (`grade.py`, `measure_memory.py`, `report.py`, and `make_sheet.py` regenerate grades, memory checks, report, and evaluation sheet). Part C scripts also use `requirements-data.txt`.
 
 ## Evaluation Results
 
-Copied from [results/report.md](results/report.md):
+Copied from [results/report.md](results/report.md) (per-question script vs reviewed rows are in [results/evaluation_sheet.csv](results/evaluation_sheet.csv)):
 
 ### Evaluation Report
 
@@ -71,7 +75,7 @@ Copied from [results/report.md](results/report.md):
 - Hybrid answered one more question right out of 25 (`18/25` vs `17/25`), too small a difference to call an improvement.
 - Hit rate strictly on `gold_page` is `16/20` (`80.0%`) for both retrievers; counting any page containing the answer gives `17/20` (`bm25`) and `18/20` (`hybrid`) because `Q1`'s answer appears on pages `5` and `7` (`hybrid` retrieved `7`), and `Q5`'s answer appears on pages `33` and `36` (`bm25` and `hybrid` retrieved `36`).
 - Source document internal errors exist in the PDF itself: Program Core credits say `55` in the page `17` header vs `54` in the Total Credits row on page `18`; Semester VI weekly hours state `TOTAL 21` on page `27` while the five course rows add up to `19` (`3+5+5+3+3`).
-- Full-eval peak RSS in `meta_bm25.json` (`3748.88 MB`) exceeded `meta_hybrid.json` (`3339.18 MB`) due to ambient process state during the initial runs; controlled 5-question checks after `ollama stop` measure `3187.91-3210.41 MB` for `bm25` and `3490.12-3498.52 MB` for `hybrid`.
+- Full-eval peak RSS in `meta_bm25.json` (`3748.88 MB`) exceeded `meta_hybrid.json` (`3339.18 MB`) (cause not investigated); controlled 5-question checks after `ollama stop` measure `3187.91-3210.41 MB` for `bm25` and `3490.12-3498.52 MB` for hybrid.
 
 ## Top Three Failures
 
@@ -82,7 +86,7 @@ Full traces and fixes are in [FAILURES.md](FAILURES.md):
 
 ## University Scoring
 
-Part C collected, source-checked (`204/204` `VERIFIED`), and scored `43` private and private deemed universities from the NIRF `2025` University Top 100 in [UNIVERSITIES.md](UNIVERSITIES.md).
+Part C collected, source-checked (`204/204` `VERIFIED`), and scored `43` private and private deemed universities from the NIRF `2025` University Top 100 in [UNIVERSITIES.md](UNIVERSITIES.md) and [data/universities_scored.csv](data/universities_scored.csv).
 
 ## AI Tools Used
 
